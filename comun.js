@@ -94,7 +94,7 @@
           </div>`).join("")}
         ${(p.videos || []).length ? `<div class="bloque"><h4>Reels</h4><div class="pista videos">${p.videos.map((v) => `
           <figure><video src="${esc(v.src)}" poster="${esc(v.poster)}" controls playsinline preload="none"></video><figcaption>${esc(v.titulo)}</figcaption></figure>`).join("")}</div></div>` : ""}
-        ${(p.galeria || []).length ? `<div class="galeria">${p.galeria.map((g) => `<img src="${esc(g)}" alt="${esc(p.titulo)}" loading="lazy">`).join("")}</div>` : ""}
+        ${(p.galeria || []).length ? `<div class="galeria">${p.galeria.map((g) => `<a href="${esc(g)}" target="_blank" rel="noopener" title="Ver en grande"><img src="${esc(g)}" alt="${esc(p.titulo)}" loading="lazy"></a>`).join("")}</div>` : ""}
         <ul class="etiquetas">${p.etiquetas.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
         ${p.enlace ? `<div class="botones izq"><a class="btn primario" href="${esc(p.enlace)}" target="_blank" rel="noopener">Ver en línea</a></div>` : ""}
       </div>`;

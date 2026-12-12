@@ -140,7 +140,7 @@ const DATOS = {
 
   herramientas: [
     "HubSpot", "Meta Ads Manager", "Meta Business Suite", "Mailchimp", "Waalaxy", "Canva Pro",
-    "CapCut", "Illustrator", "Photoshop", "Notion", "Asana", "Trello", "Google Workspace", "Hojas de cálculo", "PayPal", "PowerPoint", "WhatsApp Business", "IA generativa (Claude)",
+    "CapCut", "Illustrator", "Photoshop", "Notion", "Asana", "Trello", "Google Workspace", "Hojas de cálculo", "Wix", "PayPal", "PowerPoint", "WhatsApp Business", "IA generativa (Claude)",
   ],
 
   proceso: [
@@ -272,15 +272,16 @@ const DATOS = {
     },
     {
       slug: "remodeladora",
-      servicios: ["reels-video", "estrategia-contenido"],
-      titulo: "Sistema administrativo y de marketing para una remodeladora",
-      cliente: "Proyecto personal · Nov 2026",
-      categoria: "Estrategia",
-      descripcion: "Facturación por etapas, control de obra y plan de contenido bilingüe con más de 20 reels.",
-      objetivo: "Ordenar la administración de una empresa de remodelación y darle una presencia en redes pensada para EE. UU. y México.",
-      participacion: "Diseñé un sistema de facturación por etapas (depósito, pago de progreso, órdenes de cambio y factura final) con una herramienta propia que genera facturas en PDF y calcula saldos. Armé una hoja de control de obra con cobranza, gastos por categoría, asistencia y horas extra según las reglas laborales de California. Investigué tendencias de redes en EE. UU. y México y elaboré dos calendarios mensuales (inglés y español) con guiones y métricas.",
-      resultado: "Más de 20 reels verticales bilingües editados en formatos de tendencia (POV, antes y después, pantalla dividida), y un sistema de facturación y control de obra listo para usar.",
+      servicios: ["branding", "reels-video", "estrategia-contenido", "copywriting", "community-management"],
+      titulo: "RR Renovations: operaciones, marca y marketing",
+      cliente: "Home Renovations R&R Inc. · Thousand Oaks, California, EE. UU. · Nov 2026 – actualidad (remoto)",
+      categoria: "Branding",
+      descripcion: "Estimados y control de obra, sistema de logo con manual de marca, mascotas en vector y más de 20 reels bilingües para una remodeladora en California.",
+      objetivo: "Ordenar la administración de una empresa de remodelación residencial en el sur de California y darle una marca y una presencia digital a la altura de su trabajo.",
+      participacion: "Elaboro estimados, invoices, change orders y facturas finales (de $450 a más de $60,000 USD) con alcance detallado y una fórmula de precios con margen mínimo de ganancia. Llevo en Google Sheets la asistencia, nómina, gastos, pagos a subcontratistas y cuentas por cobrar, y coordino al equipo y a los subcontratistas en español e inglés. Propuse al dueño un plan de branding y crecimiento que fue aprobado: diseñé tres conceptos finalistas de logo con manual de marca (versiones de color, ícono y sello), paleta y tipografía, cuatro mascotas en vector para regalos y publicidad y una tarjeta de presentación digital, todo con el número de licencia que exige California (CSLB). También audité y corregí el sitio en Wix, propuse su rediseño con textos en inglés con SEO y creé la página de Facebook con publicaciones y videos de obra.",
+      resultado: "Propuesta de marca aprobada por el dueño, sistema de estimados, facturación y control de obra en uso diario, y más de 20 reels verticales bilingües editados en formatos de tendencia (POV, antes y después, pantalla dividida).",
       imagen: "img/caso-remodelacion.jpg",
+      galeria: ["img/rr/sistema-logo.jpg", "img/rr/logo-finalistas.jpg", "img/rr/mascotas.jpg", "img/rr/estimados.jpg"],
       videos: [
         { titulo: "Pantalla dividida · antes y después (EN)", src: "img/reels/reel-split-screen.mp4", poster: "img/reels/reel-split-screen.jpg" },
         { titulo: "Cinemático · house tour (ES)", src: "img/reels/reel-cinematico.mp4", poster: "img/reels/reel-cinematico.jpg" },
@@ -288,7 +289,7 @@ const DATOS = {
         { titulo: "POV · proteger todo (ES)", src: "img/reels/reel-proteger.mp4", poster: "img/reels/reel-proteger.jpg" },
       ],
       miniatura: "img/caso-remodelacion-mini.jpg",
-      etiquetas: ["Hojas de cálculo", "Automatización", "CapCut", "Reels", "Contenido bilingüe"],
+      etiquetas: ["Identidad visual", "Manual de marca", "Ilustración vectorial", "Estimados y facturación", "Google Sheets", "Wix", "Reels", "Bilingüe ES–EN"],
     },
     {
       slug: "portadas-editoriales",
@@ -308,22 +309,22 @@ const DATOS = {
 
   experiencia: [
     {
-      fecha: "Sep 2026 — Actualidad",
-      puesto: "Especialista en Pauta Digital (Freelance)",
-      lugar: "Cliente: retail de celulares a crédito",
-      texto: "Auditoría de Meta Ads, reportes ejecutivos semanales con KPIs, optimización de presupuestos, copys de conversión, respuestas automatizadas en WhatsApp/Messenger y promociones estacionales (Buen Fin).",
-    },
-    {
-      fecha: "Nov 2026",
-      puesto: "Sistema administrativo y de marketing",
-      lugar: "Proyecto personal · Empresa de remodelación",
-      texto: "Facturación por etapas con generación de PDF, control de obra con horas extra según reglas de California, plan de contenido bilingüe y más de 20 reels.",
+      fecha: "Nov 2026 — Actualidad",
+      puesto: "Asistente Administrativa y de Operaciones (remoto)",
+      lugar: "Home Renovations R&R Inc. (RR Renovations) · Thousand Oaks, California, EE. UU.",
+      texto: "Estimados, invoices y change orders de $450 a $60,000+ USD con fórmula de margen; nómina, gastos y cuentas por cobrar en Google Sheets; coordinación bilingüe de equipo, subcontratistas y clientes. Propuesta de branding aprobada: logo con manual de marca, mascotas en vector, sitio en Wix y página de Facebook.",
     },
     {
       fecha: "Oct 2026 — Actualidad",
       puesto: "Fundadora y creadora de contenido",
       lugar: "Mesa para Todos · Productos digitales",
       texto: "Marca de 7 recetarios en PDF (800+ recetas): precios y paquetes, anuncios, guiones de venta por WhatsApp, campañas de lanzamiento y cobro con PayPal.",
+    },
+    {
+      fecha: "Sep 2026 — Actualidad",
+      puesto: "Especialista en Pauta Digital (Freelance)",
+      lugar: "Cliente: retail de celulares a crédito",
+      texto: "Auditoría de Meta Ads, reportes ejecutivos semanales con KPIs, optimización de presupuestos, copys de conversión, respuestas automatizadas en WhatsApp/Messenger y promociones estacionales (Buen Fin).",
     },
     {
       fecha: "May 2024 — Mar 2026",
