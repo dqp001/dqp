@@ -32,7 +32,7 @@ const DATOS = {
   // Agenda de Calendly: pega aquí el enlace de tu evento
   // (ej: "https://calendly.com/tu-usuario/30min").
   // Vacío = no se muestra el calendario ni los botones de "Agenda una llamada".
-  calendly: "",
+  calendly: "https://calendly.com/dqp001/30min",
 
   redes: [
     { nombre: "LinkedIn", url: "https://www.linkedin.com/in/daniela-itzel-quintana-pe%C3%B1aloza-569819263" },

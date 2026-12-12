@@ -31,5 +31,7 @@
     sc.async = true;
     document.body.appendChild(sc);
     if (location.hash === "#agenda") setTimeout(() => seccion.scrollIntoView({ behavior: "smooth" }), 300);
+  } else {
+    $("#agenda").remove();
   }
 })();
