@@ -659,3 +659,14 @@ main { animation: vt-entrar .6s cubic-bezier(.2,.8,.2,1) both; }
   .servicio-nav .sn-sig { text-align: left; }
 }
 @media (max-width: 800px) and (min-width: 0px) { .menu-btn { display: block; } }
+
+/* ---------- Agenda (Calendly) ---------- */
+.agenda-cabecera { text-align: center; max-width: 620px; margin: 0 auto 1.5rem; }
+.agenda-marco { max-width: 1000px; margin: 0 auto; border-radius: var(--radio); padding: 2px;
+  background: linear-gradient(135deg, var(--acento), var(--acento-2)); box-shadow: var(--sombra); }
+.agenda-widget { min-width: 280px; height: 700px; border-radius: calc(var(--radio) - 2px); overflow: hidden; background: var(--fondo-2); }
+.agenda-widget iframe { border-radius: calc(var(--radio) - 2px); }
+.agenda-cargando { display: grid; place-items: center; height: 100%; margin: 0; color: var(--muted); }
+.agenda-alterna { text-align: center; margin-top: 1rem; font-size: .9rem; }
+.agenda-alterna a { color: var(--acento); }
+@media (max-width: 700px) { .agenda-widget { height: 1000px; } }

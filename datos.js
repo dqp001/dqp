@@ -29,6 +29,11 @@ const DATOS = {
   // Vacío = el formulario abre el correo del visitante.
   formspreeId: "",
 
+  // Agenda de Calendly: pega aquí el enlace de tu evento
+  // (ej: "https://calendly.com/tu-usuario/30min").
+  // Vacío = no se muestra el calendario ni los botones de "Agenda una llamada".
+  calendly: "",
+
   redes: [
     { nombre: "LinkedIn", url: "https://www.linkedin.com/in/daniela-itzel-quintana-pe%C3%B1aloza-569819263" },
     { nombre: "Instagram @dqp_mkt", url: "https://www.instagram.com/dqp_mkt" },

@@ -137,6 +137,18 @@
   //  Lo siguiente se ejecuta cuando la página ya pintó su contenido
   // =====================================================================
   document.addEventListener("DOMContentLoaded", () => {
+    // Botón "Agenda una llamada" junto a cada "Escríbeme" (solo si hay Calendly en datos.js)
+    if (DATOS.calendly) {
+      document.querySelectorAll('a.btn.primario[href^="contacto.html"]').forEach((a) => {
+        if (location.pathname.endsWith("contacto.html")) return;
+        const b = document.createElement("a");
+        b.href = "contacto.html#agenda";
+        b.className = "btn agendar";
+        b.textContent = "📅 Agenda una llamada";
+        a.after(b);
+      });
+    }
+
     // Tema
     const btnTema = $(".tema");
     if (btnTema) btnTema.addEventListener("click", () => {
